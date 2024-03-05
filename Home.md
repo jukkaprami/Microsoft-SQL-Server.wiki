@@ -21,6 +21,10 @@ Mixed autentikaatio, salasana `Q2werty`
 
 Palomuuriin tehty reikä joka sallii sisääntulevan liikenteen portista tcp 1433
 
+Asennetaan OLE DB Driver osoitteesta: `https://learn.microsoft.com/en-us/sql/connect/oledb/download-oledb-driver-for-sql-server?view=sql-server-ver15`
+
+
+
 
 
 
