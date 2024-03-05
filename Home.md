@@ -19,6 +19,9 @@ Mixed autentikaatio, salasana `Q2werty`
 |Log hakemisto| `C:\Program Files\Microsoft SQL Server\MSSQL16.MSSQLSERVER\MSSQL\Data` |
 |Backup hakemisto| `C:\Program Files\Microsoft SQL Server\MSSQL16.MSSQLSERVER\MSSQL\Backup` |
 
+Palomuuriin tehty reikä joka sallii sisääntulevan liikenteen portista tcp 1433
+
+
 
 
 
